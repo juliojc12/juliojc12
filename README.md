@@ -1,5 +1,5 @@
 # 💫 Sobre mim:
-Sou formado em Ciência da Computação pela UNISUAM e atualmente trabalho com criação e manutenção de RPAs (Robotic Process Automation) utilizando C#. Além disso, possuo interesse em Python para criação de agentes de IA. Em meus projetos, busco sempre aprimorar minhas habilidades e aprender novas tecnologias para entregar soluções eficientes e inovadoras.
+Sou formado em Ciência da Computação e atualmente trabalho com criação, manutenção e evolução de RPAs (Robotic Process Automation) utilizando C#. Além disso, possuo interesse em Python para criação de agentes de IA. Em meus projetos, busco sempre aprimorar minhas habilidades e aprender novas tecnologias para entregar soluções eficientes e inovadoras.
 
 
 ## 🌐 Socials:
